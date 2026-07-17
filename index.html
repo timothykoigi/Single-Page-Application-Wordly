@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wordly Dictionary SPA</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="header-content">
+
+            <div>
+                <h1>📚 Wordly Dictionary</h1>
+                <p>Search for word definitions, pronunciations, synonyms and examples instantly.</p>
+            </div>
+
+            <button id="theme-toggle" class="theme-btn">
+                🌙 Dark Mode
+            </button>
+
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- Search Form -->
+
+        <form class="search-bar" id="search-form">
+
+            <input
+                type="text"
+                id="search-input"
+                placeholder="Enter a word..."
+                aria-label="Search for a word"
+                autocomplete="off">
+
+            <button
+                type="submit"
+                id="search-button"
+                aria-label="Submit search">
+
+                🔍 Search
+
+            </button>
+
+        </form>
+
+        <!-- Welcome Message -->
+
+        <div id="welcome-message">
+
+            <h2>Welcome to Wordly Dictionary</h2>
+
+            <p>
+                Search any English word to view:
+            </p>
+
+            <ul>
+                <li>✔ Pronunciation</li>
+                <li>✔ Definitions</li>
+                <li>✔ Example Sentences</li>
+                <li>✔ Synonyms</li>
+                <li>✔ Audio Pronunciation</li>
+            </ul>
+
+        </div>
+
+        <!-- Results -->
+
+        <section class="results" id="results" aria-live="polite">
+
+            <!-- Loading -->
+
+            <div id="loading-display" class="loading" style="display:none;">
+
+                <div class="spinner"></div>
+
+                <p>Loading...</p>
+
+            </div>
+
+            <!-- Error -->
+
+            <div
+                id="error-display"
+                class="error"
+                style="display:none;">
+            </div>
+
+            <!-- Word -->
+
+            <div
+                id="word-display"
+                class="word"
+                style="display:none;">
+            </div>
+
+            <!-- Phonetic -->
+
+            <div
+                id="phonetic-display"
+                class="phonetic"
+                style="display:none;">
+            </div>
+
+            <!-- Audio -->
+
+            <div
+                id="audio-display"
+                class="audio"
+                style="display:none;">
+
+                <audio
+                    id="audio-player"
+                    controls>
+                </audio>
+
+            </div>
+
+            <!-- Definitions -->
+
+            <div
+                id="definitions-display"
+                class="definition"
+                style="display:none;">
+            </div>
+
+            <!-- Synonyms -->
+
+            <div
+                id="synonyms-display"
+                class="synonyms"
+                style="display:none;">
+
+                <h3>Synonyms</h3>
+
+                <ul id="synonyms-list"></ul>
+
+            </div>
+
+            <!-- Source -->
+
+            <div
+                id="source-display"
+                style="display:none;">
+            </div>
+
+            <!-- Save Favorite -->
+
+            <button
+                id="save-favorite"
+                style="display:none;">
+
+                ❤️ Save Favorite
+
+            </button>
+
+        </section>
+
+        <!-- Favorite Words -->
+
+        <section id="favorites-section">
+
+            <h2>⭐ Favorite Words</h2>
+
+            <ul id="favorites-list"></ul>
+
+        </section>
+
+        <!-- Search History -->
+
+        <section id="history-section">
+
+            <h2>🕒 Recent Searches</h2>
+
+            <ul id="history-list"></ul>
+
+        </section>
+
+        <!-- About -->
+
+        <section class="about">
+
+            <h2>About Wordly</h2>
+
+            <p>
+
+                Wordly is a Single Page Application (SPA)
+                developed using HTML, CSS and JavaScript.
+
+                It communicates with the Free Dictionary API
+                using the Fetch API to retrieve live word
+                definitions, pronunciations, examples,
+                synonyms and pronunciation audio without
+                refreshing the page.
+
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>
+
+            &copy; 2026 Wordly Dictionary SPA |
+            Developed by Timothy Koigi
+
+        </p>
+
+    </footer>
+
+    <script src="index.js"></script>
+
+</body>
+</html>
